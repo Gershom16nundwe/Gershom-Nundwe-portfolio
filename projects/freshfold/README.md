@@ -1,0 +1,1 @@
+Open `index.html` in a browser. Bilingual English/Chinese front-end demo with language switching, booking preview, sample orders and sample tracking. No server or external dependencies. No booking is actually submitted. See `../../docs/project-specifications/freshfold-laundry.md`.

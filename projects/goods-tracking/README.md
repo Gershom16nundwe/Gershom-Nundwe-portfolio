@@ -1,0 +1,1 @@
+Open `index.html` in a browser. Search fictional sample goods records by reference, item, destination or status. No database, carrier API or live tracking is connected. See `../../docs/project-specifications/goods-tracking.md`.

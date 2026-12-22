@@ -1,0 +1,13 @@
+GITHUB UPLOAD GUIDE
+
+1. Extract this ZIP.
+2. Open https://github.com/Gershom16nundwe/gershom-nundwe-portfolio
+3. Choose Add file → Upload files.
+4. Select everything INSIDE the extracted folder and upload it.
+5. Do not upload only the ZIP.
+6. Ensure index.html is directly in the repository root beside README.md and both resume PDFs.
+7. Keep projects/, docs/, career/ and screenshots/ folders intact.
+8. Commit the upload.
+9. Open Settings → Pages → Deploy from a branch → main → /(root) → Save.
+
+Preserve the directory structure so local screenshots, project demos, PDFs and specifications work.

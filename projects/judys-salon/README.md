@@ -1,0 +1,1 @@
+Open `index.html` in a browser. Static responsive website concept; CSS-generated artwork avoids remote image dependencies. Screenshots are in `screenshots/judys-salon/`. See `../../docs/project-specifications/judys-salon.md`.
